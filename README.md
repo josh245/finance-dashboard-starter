@@ -2,7 +2,16 @@
 
 Build your own private finance dashboard with an AI coding assistant. Pick a name, choose colours and decide which features to include. The starter gives the assistant a design brief, calculation rules, privacy requirements and tests to run.
 
-The default dashboard has three pages. **Overview** combines cash flow, savings goals and a monthly recap. **Investing** separates portfolio value from returns and shows holdings and sector exposure. **Cards** includes budgets, spending trends, a calendar heatmap, subscriptions and merchant analytics.
+## Dashboard preview
+
+These screenshots show an example build named **Northline**. All balances, holdings and transactions are fictional. Select any screenshot to see it at full size.
+
+[![Overview with a one-month investment returns chart, three savings goals and a monthly recap](overview.jpg)](overview.jpg)
+
+| Investing | Cards |
+| :--- | :--- |
+| [![One year of portfolio value, allocation by holding and exposure by sector](investing.jpg)](investing.jpg) | [![Daily spending across five cards with a month-end forecast and category budgets](cards.jpg)](cards.jpg) |
+| Switch between portfolio value and returns that exclude deposits and withdrawals. | Filter by card, compare months, explore the spending heatmap and track subscriptions. |
 
 ## Quick start
 
