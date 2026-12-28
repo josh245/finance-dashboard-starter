@@ -1,0 +1,70 @@
+{
+  "name": "Northline",
+  "monogram": "NL",
+  "theme": {
+    "background": "#0B0F14",
+    "panel": "#191F27",
+    "accent": "#70EBC0",
+    "text": "#F1F5FA",
+    "muted": "#ADB8C5",
+    "gain": "#70EBC0",
+    "loss": "#FF9DAC",
+    "charts": [
+      "#70EBC0",
+      "#82B8FC",
+      "#BB9AFF",
+      "#FFBB83",
+      "#ED96B9"
+    ],
+    "glass": "subtle"
+  },
+  "locale": "en-CA",
+  "currency": "CAD",
+  "timeZone": "America/Toronto",
+  "features": {
+    "investing": true,
+    "cards": true,
+    "savingsPlanner": true,
+    "monthlyRecap": true,
+    "spendingHeatmap": true,
+    "spendingForecast": true,
+    "merchantAnalytics": true,
+    "merchantRules": true,
+    "subscriptions": true,
+    "spendingComparisons": true
+  },
+  "cardIssuers": [
+    "Amex",
+    "TD",
+    "Scotiabank",
+    "Rogers Bank",
+    "Wealthsimple"
+  ],
+  "categories": [
+    "Groceries",
+    "Dining",
+    "Transport",
+    "Shopping",
+    "Home",
+    "Bills",
+    "Subscriptions",
+    "Travel",
+    "Health",
+    "Entertainment",
+    "Personal care",
+    "Education",
+    "Fees & interest",
+    "Other"
+  ],
+  "demo": {
+    "portfolio": 808000,
+    "monthlyCardSpend": 2500,
+    "monthlyIncome": 6400,
+    "monthlyOtherExpenses": 2100,
+    "monthlySavingsGoal": 1700
+  },
+  "integrations": {
+    "investments": "off",
+    "cards": "off"
+  }
+}

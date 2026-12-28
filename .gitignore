@@ -1,0 +1,14 @@
+# Keep personal data and generated projects out of the starter repository.
+.env
+.env.*
+*.csv
+*.ofx
+*.qfx
+*.sqlite*
+*.db
+*.pem
+*.key
+*.local.json
+build-request.txt
+node_modules/
+.DS_Store
