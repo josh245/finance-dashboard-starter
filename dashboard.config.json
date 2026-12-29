@@ -2,19 +2,22 @@
   "name": "Northline",
   "monogram": "NL",
   "theme": {
-    "background": "#0A0C10",
-    "panel": "#181B22",
-    "accent": "#6DEBC5",
-    "text": "#F1F5FA",
-    "muted": "#A8B1BF",
-    "gain": "#6DEBC5",
-    "loss": "#FF9BAF",
+    "background": "#080A10",
+    "panel": "#151925",
+    "accent": "#69EFCB",
+    "text": "#F4F7FF",
+    "muted": "#AAB6CB",
+    "gain": "#69EFCB",
+    "loss": "#FF9DAF",
     "charts": [
       "#75F7D0",
       "#B7ACFF",
       "#FFC49B",
       "#82C9FF",
-      "#ED96B9"
+      "#ED96B9",
+      "#8BE1EE",
+      "#C3D884",
+      "#E7A4FF"
     ],
     "glass": "subtle",
     "motion": true
@@ -60,6 +63,7 @@
   "demo": {
     "portfolio": 808000,
     "monthlyCardSpend": 2500,
+    "monthlyCardBudget": 2600,
     "monthlyIncome": 6400,
     "monthlyOtherExpenses": 2100,
     "monthlySavingsGoal": 1700
