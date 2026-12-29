@@ -11,9 +11,17 @@ Keep a single editable settings file in the generated project. Validate settings
 ## Look and navigation
 
 - Use `name` in the header, page titles and accessibility labels. Draw an original favicon and header mark from `monogram`. Use a plain solid header, a quiet solid background and a compact modern sans serif with tabular numerals. Use the exact theme colours for the app and the chart palette in listed order.
-- For `glass: "subtle"`, give panels thin translucent borders, a faint inner highlight at the top and a soft shadow. Keep the header flat. For `"off"`, use flat panels with simple dividing lines. Avoid wallpaper, glow, large decorative text and excessive gradients.
+- For `glass: "subtle"`, give panels thin translucent borders, a faint inner highlight at the top and a soft shadow. Keep the header flat. For `"off"`, use flat panels with simple dividing lines. Reserve soft illumination for selected data points. Keep the backdrop plain and typography compact.
 - Use a centred content area up to 1320px, compact spacing, 16–20px corners, readable labels and visible keyboard focus. Keep main links visible. Group secondary links under an accessible More button on small screens. Use one padded rounded selection highlight within each tab group. Make hover distinguishable from selection.
 - Build separate Overview, Investing and Cards routes. Hide disabled pages and their links. Keep date, account and card filters through drill-downs. Use the configured locale, currency and time zone in calculations and labels. Do not silently combine currencies. If conversion is needed, require a dated rate and show its source.
+
+## Motion and interaction
+
+- Use the same display settings across all three pages. Default to `theme.motion` (true if omitted). Include a motion switch and Replay button. Honour system reduced motion even on replay. When disabled, show final states immediately. Never delay keyboard input or data access.
+- Reveal the performance line over 650 ms with a translucent fill and a highlighted last point. Interpolate between time windows over 300 ms. Recalculate axes, labels and accessible summaries from the selected data. Preserve gaps in the series.
+- Draw allocation as a tilted segmented ring with a fine highlight on its rim and subtly shaded sides. Match angles to actual weights. Hover, keyboard focus and tap should highlight the same slice and legend row. Keep a readable text breakdown and all drill-downs.
+- Stagger spending bars and goal progress fills over 400 ms. Keep the full day hit area independent of the painted bar and position tooltips outside the grid flow. Check the first and last days on phones. Prevent tab highlights from covering their text.
+- Verify that replay, navigation and resizing preserve filters, focus and privacy. Never animate from a hidden balance.
 
 ## The two data modes
 
@@ -23,11 +31,11 @@ Provide **Hide balances** everywhere. Hide amounts, card activity, goals and sen
 
 ## Overview
 
-Put portfolio value and a small contribution-adjusted returns chart beside the savings planner. Below them, show a month selector, recap, six-month card spending chart, cash flow, net worth and account allocation. Use two columns on wide layouts and one on phones. Link summaries to the matching month and filters on each detail page. Omit unavailable modules and let the others fill the space.
+Lead with a performance chart and account allocation ring in a two-to-one split. Default to one year. Include Value and Returns modes and the same periods as Investing. Below them, show daily card spending, editable savings goals and top holdings in three aligned panels. Show portfolio weights and use sparklines only when real price history exists. Stack panels on phones. Retain the month selector, recap, six-month spending, cash flow and net worth below. Link summaries to the matching month and filters on each detail page. Omit unavailable modules and let the others fill the space.
 
 - Net worth equals investments plus manually entered outside assets less outstanding debts. Avoid double counting brokerage cash and card charges. Show missing inputs explicitly.
 - Monthly savings equal take-home income less net card spending and non-card expenses. Savings rate uses positive take-home income as denominator. Distinguish missing inputs from a confirmed zero.
-- With `savingsPlanner`, support creating, editing and removing named goals with confirmation. Track target amount, saved so far, monthly contribution and due month. Show progress, remaining amount, required monthly contribution rounded up to a currency minor unit, estimated finish and on-track status. Count one contribution per month including this month and the target month. Handle overdue, completed and zero-contribution goals. Compare total monthly commitments with the savings goal. Updates are manual and move no money.
+- With `savingsPlanner`, support creating, editing and removing named goals with confirmation. Track target amount, saved so far, monthly contribution and due month. Show progress, remaining amount, required monthly contribution rounded up to a currency minor unit, estimated finish and on-track status. Count one contribution per month including this month and the target month. Handle overdue, completed and zero-contribution goals. Compare total monthly commitments with the savings goal. Preview the effect of changing monthly contributions with a labelled slider and numeric input. Save only on confirmation. Updates are manual and move no money.
 - With `monthlyRecap`, show the selected calendar month's spending versus the equivalent prior period, top category and merchant, investment results and progress toward savings. Use previous month-end as the investment opening balance. Mark incomplete periods. Do not send emails.
 
 ## Investing

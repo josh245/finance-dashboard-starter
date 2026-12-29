@@ -6,12 +6,16 @@ Build your own private finance dashboard with an AI coding assistant. Pick a nam
 
 These screenshots show an example build named **Northline**. All balances, holdings and transactions are fictional. Select any screenshot to see it at full size.
 
-[![Overview with a one-month investment returns chart, three savings goals and a monthly recap](overview.jpg)](overview.jpg)
+[![Overview with portfolio performance, an allocation ring, daily spending, savings goals and top holdings](overview.jpg)](overview.jpg)
 
 | Investing | Cards |
 | :--- | :--- |
-| [![One year of portfolio value, allocation by holding and exposure by sector](investing.jpg)](investing.jpg) | [![Daily spending across five cards with a month-end forecast and category budgets](cards.jpg)](cards.jpg) |
+| [![Portfolio performance and interactive allocation charts](investing.jpg)](investing.jpg) | [![Card filters, spending breakdown and month-end forecast](cards.jpg)](cards.jpg) |
 | Switch between portfolio value and returns that exclude deposits and withdrawals. | Filter by card, compare months, explore the spending heatmap and track subscriptions. |
+
+[![Spending heatmap with daily totals for a fictional account](heatmap.jpg)](heatmap.jpg)
+
+The starter includes a build prompt and an offline customizer. The example uses a solid header, lightly tinted panels and interactive charts. Switch between value and returns, explore an allocation slice, or filter a heatmap by card in the generated dashboard.
 
 ## Quick start
 
@@ -33,7 +37,7 @@ You can also open **Load settings** in the customizer to preview your edited JSO
 | Setting | What to change |
 | --- | --- |
 | `name`, `monogram` | Use your own display name and one to four initials. |
-| `theme` | Set six-digit hex colours for the page, panel, accent, text, muted labels, gains, losses and charts. Set `glass` to `subtle` or `off`. |
+| `theme` | Set six-digit hex colours for the page, panel, accent, text, muted labels, gains, losses and charts. Set `glass` to `subtle` or `off`. Set `motion` to `false` for static charts. The preview respects system settings for reduced motion. |
 | `currency`, `locale`, `timeZone` | For example, use `GBP`, `en-GB` and `Europe/London`. Demo amounts are interpreted in the chosen currency. There is no automatic conversion. |
 | `features` | Switch individual features on or off with `true` or `false`. Turning off Cards also disables its related reports. |
 | `cardIssuers`, `categories` | Replace the example issuer and category names. These labels do not establish connections. |
