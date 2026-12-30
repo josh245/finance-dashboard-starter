@@ -4,11 +4,11 @@ Design your own private dashboard for investments, credit cards and savings. The
 
 ## Dashboard preview
 
-**Northline** is an example build using the **Satin v2** design. All balances, holdings and transactions are fictional. Select a screenshot to view it at full size.
+**Northline** shows the **Violet glass** theme. The overview puts portfolio value, monthly budget, savings goals, card spending, allocation and top holdings in one grid. All balances, holdings and transactions are fictional. Select a screenshot to view it at full size.
 
 [![Overview with portfolio performance, allocation by account, daily spending, savings goals and top holdings](overview.jpg)](overview.jpg)
 
-The allocation dial shows how your portfolio is split across accounts. Hover over a segment or focus its row to [see the account’s share](ring.jpg). The same colours follow each account into the net worth breakdown.
+In the offline customizer, the allocation dial shows how your portfolio is split across accounts. Hover over a segment or focus its row to [see the account’s share](ring.jpg). The same colours follow each account into the net worth breakdown.
 
 [![Net worth with a proportional strip and a balance and percentage for each account](accounts.jpg)](accounts.jpg)
 
@@ -19,9 +19,9 @@ The allocation dial shows how your portfolio is split across accounts. Hover ove
 
 ### Monthly budget
 
-The gauge measures spending after refunds against the combined budget. The example has used 91.3% of its $2,600 budget. The forecast estimates where the month will end.
+Overview shows the amount left next to a wallet and progress bar. On Cards, the gauge compares spending after refunds with the same budget. In this December snapshot, $2,413.77 of $2,600 has been spent (92.8%). The month-end forecast is $2,495.06. The offline customizer uses the full-month example of $2,500, so it shows $100 remaining.
 
-[![Monthly spending with $226.52 remaining and a forecast of $61.11 under budget, alongside the category breakdown](budget.jpg)](budget.jpg)
+[![Monthly spending with $186.23 remaining and a forecast of $104.94 under budget, alongside the category breakdown](budget.jpg)](budget.jpg)
 
 <details>
 <summary>Explore the spending heatmap</summary>
@@ -33,7 +33,7 @@ The gauge measures spending after refunds against the combined budget. The examp
 ## Quick start
 
 1. Select **Code → Download ZIP** on GitHub and extract the folder. Open [customize.html](customize.html) in your browser from the extracted folder. On GitHub, download the file first.
-2. Change the name, initials, colours, regional settings and features. The preview uses fictional amounts. Changes stay in the tab until you download the settings.
+2. Choose Glass, Focus or Satin. In Glass, try Violet, Rose or Dusk and adjust the opacity. Change the name, initials, colours, regional settings and features. The preview uses fictional amounts. Changes stay in the tab until you download the settings.
 3. Select **Copy build prompt**. Paste the result into an AI coding assistant in a new, empty project. The copied text includes the settings. If your browser blocks clipboard access, use **View full prompt** and copy the text manually.
 4. Ask for a local preview. Review the tests, calculations and owner-only access controls before adding real data.
 
@@ -50,11 +50,13 @@ You can also open **Load settings** in the customizer to preview your edited JSO
 | Setting | What to change |
 | --- | --- |
 | `name`, `monogram` | Use your own display name and one to four initials. |
-| `theme` | Set six-digit hex colours for the page, panel, accent, text, muted labels, gains, losses and charts. Set `glass` to `subtle` or `off`. Set `motion` to `false` for static charts. The preview respects system settings for reduced motion. |
+| `theme` | Set six-digit hex colours for the page, panel, accent, text, muted labels, gains, losses and charts. Set `motion` to `false` for static charts. The preview respects system settings for reduced motion. |
+| `theme.glass` | Choose `full` (Glass), `off` (Focus) or `subtle` (Satin). Older settings keep their appearance. |
+| `theme.scene`, `theme.glassOpacity` | Choose `Violet`, `Rose` or `Dusk`. Use a whole percentage from 36 to 86. The default is Violet at 46%. |
 | `currency`, `locale`, `timeZone` | For example, use `GBP`, `en-GB` and `Europe/London`. Demo amounts are interpreted in the chosen currency. There is no automatic conversion. |
 | `features` | Switch individual features on or off with `true` or `false`. Turning off Cards also disables its related reports. |
 | `cardIssuers`, `categories` | Replace the example issuer and category names. These labels do not establish connections. |
-| `demo` | Use fictional major currency units. The default profile has 808,000 invested and spends about 2,500 per full month on cards against a 2,600 budget. Set `monthlyCardBudget` to 0 to remove the gauge. Older settings files without a budget still load. |
+| `demo` | Use fictional major currency units. The default profile has 808,000 invested and spends about 2,500 per full month on cards against a 2,600 budget. Set `monthlyCardBudget` to 0 to show spending without a budget target. Older settings files without a budget still load. |
 | `integrations` | Both default to `off`. Optional values are `snaptrade` for investments and `plaid` for cards. These request adapter code only. |
 
 ## Privacy and connected accounts

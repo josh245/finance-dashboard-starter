@@ -2,11 +2,11 @@
   "name": "Northline",
   "monogram": "NL",
   "theme": {
-    "background": "#080A10",
-    "panel": "#151925",
+    "background": "#130A20",
+    "panel": "#180D29",
     "accent": "#69EFCB",
-    "text": "#F4F7FF",
-    "muted": "#AAB6CB",
+    "text": "#FFFCFF",
+    "muted": "#E2DAF2",
     "gain": "#69EFCB",
     "loss": "#FF9DAF",
     "charts": [
@@ -19,8 +19,10 @@
       "#C3D884",
       "#E7A4FF"
     ],
-    "glass": "subtle",
-    "motion": true
+    "glass": "full",
+    "motion": true,
+    "scene": "Violet",
+    "glassOpacity": 46
   },
   "locale": "en-CA",
   "currency": "CAD",
